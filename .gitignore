@@ -1,0 +1,17 @@
+# --- Datasets ---
+Data/
+*.csv
+
+# --- Python Environment ---
+venv/
+.venv/
+env/
+
+# --- IDEs ---
+.idea/
+.vscode/
+
+# --- Python Internals ---
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
